@@ -1,0 +1,75 @@
+{
+  "env": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz",
+    "cores": 8,
+    "threads_used_by_kernels": 1,
+    "bonds_in_sample": 3000,
+    "rows_benchmarked": 100000,
+    "repeats": 7
+  },
+  "prepare_bonds_per_sec": {
+    "workers=1": {
+      "median_per_sec": 1759.4359927633627,
+      "min_per_sec": 1755.3779597934151,
+      "max_per_sec": 1766.4765402481958,
+      "cv_pct": 0.26045830908205114
+    },
+    "workers=4": {
+      "median_per_sec": 2886.1593022375528,
+      "min_per_sec": 2805.4934921771624,
+      "max_per_sec": 3098.653412092845,
+      "cv_pct": 4.219982700558477
+    },
+    "workers=8": {
+      "median_per_sec": 3692.4789187890883,
+      "min_per_sec": 3270.0092339216244,
+      "max_per_sec": 3777.908738837916,
+      "cv_pct": 6.2021797511276535
+    }
+  },
+  "kernel_bonds_per_sec": {
+    "price": {
+      "median_per_sec": 323756.8488324648,
+      "min_per_sec": 308817.47829461895,
+      "max_per_sec": 332086.7812998763,
+      "cv_pct": 2.57654794671863
+    },
+    "yield_solve": {
+      "median_per_sec": 80579.43660340586,
+      "min_per_sec": 77399.2549406945,
+      "max_per_sec": 82536.8657096791,
+      "cv_pct": 1.9121279753900338
+    },
+    "price_plus_full_risk": {
+      "median_per_sec": 251598.89253277433,
+      "min_per_sec": 221779.96062057052,
+      "max_per_sec": 254538.15105030462,
+      "cv_pct": 4.318280443974024
+    }
+  },
+  "mean_flows_per_bond": 41.428333333333335,
+  "single_bond_latency_us": {
+    "price": {
+      "p50": 11.190999999999999,
+      "p95": 15.46965,
+      "p99": 42.842089999999985,
+      "max": 98.698
+    },
+    "solve_yield": {
+      "p50": 141.43599999999998,
+      "p95": 175.27984999999998,
+      "p99": 204.54175999999998,
+      "max": 336.878
+    }
+  },
+  "baseline_quantlib": {
+    "bonds": 1500,
+    "quantlib_yield_solves_per_sec": 8918.05110089848,
+    "ours_scalar_yield_solves_per_sec": 7076.771120119749,
+    "quantlib_build_bonds_per_sec": 22882.41934269942,
+    "vectorised_speedup_vs_quantlib_solve": 9.035543269682275
+  }
+}

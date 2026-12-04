@@ -1,0 +1,2 @@
+# Runtime dependencies (exact pins; numpy is the only third-party runtime package)
+numpy==2.5.5

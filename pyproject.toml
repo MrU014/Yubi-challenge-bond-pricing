@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond"
+version = "1.0.0"
+description = "Deterministic high-precision bond pricing engine"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.5.5"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "hypothesis==6.170.28", "QuantLib==1.44"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
