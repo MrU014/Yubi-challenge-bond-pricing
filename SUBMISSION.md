@@ -2,8 +2,8 @@
 
 - **Candidate Name:** Anas Badat
 - **Institution & Roll Identifier:** VIT Chennai | 23BCE1530
-- **GitHub Repository Link:** https://github.com/MrU014/yubi-challenge-bond-pricing
-- **Target Commit Hash:** [SHA – fill after final commit]
+- **GitHub Repository Link:** https://github.com/MrU014/Yubi-challenge-bond-pricing
+- **Target Commit Hash:** 2bd013c6bb231513792f452885c922566dc581ef (code commit; a docs-only commit adds this line)
 
 ## 1. Problem Definition
 Build a deterministic, fast engine that turns term sheets (coupon, dates, day-count, calendar, amortization, step-ups) and market data into cash flows, prices and yields, with risk numbers, a discount curve, and a demand-elasticity estimate.
